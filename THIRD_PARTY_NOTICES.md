@@ -1,7 +1,7 @@
 # Third-party notices
 
-CC Port is distributed under the MIT License, but it depends on third-party
-software under other open-source licenses. The dependency manifests and lock
+CC Port is distributed under [MITNC-1.0](LICENSE). Its third-party
+dependencies retain their own licenses. The dependency manifests and lock
 files remain the authoritative record of the versions used to build a release.
 
 The direct runtime dependencies declared by the v0.5.0 source tree were

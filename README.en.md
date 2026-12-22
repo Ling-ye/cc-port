@@ -5,7 +5,7 @@
 [中文](README.md) · [Download for Windows](https://github.com/Ling-ye/cc-port/releases/tag/v0.6.0) · [Quick start](docs/getting-started.en.md) · [Report an issue](https://github.com/Ling-ye/cc-port/issues)
 
 [![CI](https://github.com/Ling-ye/cc-port/actions/workflows/ci.yml/badge.svg)](https://github.com/Ling-ye/cc-port/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 ![Windows 10/11 x64](https://img.shields.io/badge/Windows-10%2F11_x64-0078D4?logo=windows)
 ![Public Beta](https://img.shields.io/badge/status-public_beta-orange)
 
@@ -262,4 +262,4 @@ Bug fixes, documentation corrections, and small changes can go directly to a pul
 
 ## License
 
-[MIT](LICENSE) © 2026 Lingye · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[MITNC-1.0](LICENSE) © 2026 Lingye · [Third-party notices](THIRD_PARTY_NOTICES.md)

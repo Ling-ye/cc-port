@@ -37,7 +37,7 @@ describe("GuideView merged project information", () => {
     expect(screen.queryByText("Overview")).not.toBeInTheDocument();
     expect(screen.queryByText("Add Resource")).not.toBeInTheDocument();
     expect(screen.getByText(/Collects GitHub references, imports local folders/)).toBeVisible();
-    expect(screen.getByText("Open source under the MIT License.")).toBeVisible();
+    expect(screen.getByText("Source available under MITNC-1.0.")).toBeVisible();
 
     await user.click(screen.getByRole("button", { name: "Star CC Port on GitHub" }));
     await user.click(screen.getByRole("button", { name: /github.com\/Ling-ye\/cc-port/ }));
